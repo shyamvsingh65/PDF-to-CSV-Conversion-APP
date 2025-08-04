@@ -1,0 +1,10 @@
+openai
+python-dotenv
+pandas
+requests
+PyMuPDF
+Pillow
+
+json5
+
+streamlit
